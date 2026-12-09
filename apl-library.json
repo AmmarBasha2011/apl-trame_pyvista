@@ -1,20 +1,20 @@
 {
-  "name": "trame_pyvista",
-  "package": "trame-pyvista",
-  "version": "1.0.0",
-  "title": "مكتبة trame_pyvista — مكتبة trame للغة APL للغة APL",
-  "description": "مكتبة trame للغة APL. كلمات عربية للغة APL تلف حزمة trame.",
-  "entry": "trame_pyvista_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trame-pyvista"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trame_pyvista"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trame_pyvista"
+ "name": "trame_pyvista",
+ "package": "trame-pyvista",
+ "version": "1.0.0",
+ "title": "مكتبة trame_pyvista للغة APL",
+ "description": "مكتبة trame للغة APL. كلمات عربية للغة APL تلف حزمة trame.",
+ "entry": "trame_pyvista_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trame-pyvista"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trame_pyvista"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trame_pyvista"
 }
